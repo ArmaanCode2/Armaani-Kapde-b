@@ -1,0 +1,47 @@
+<nav>
+        <h2>Armaani</h2><h2>Kapde</h2>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="#recommend">T-shirts</a></li>
+                <li>Contact</li>
+            </ul>
+            <div class="app">
+
+                <div class="menu-toggle">
+                    <div class="hamburger">
+                        <span></span>
+                    </div>
+                </div>
+                <aside class="sidebar">
+                    <div class="menu">
+                        <a href="/" class="menu-item is-active">Home</a>
+                        <a href="#recommend" class="menu-item">Collections</a>
+                    </div>
+                    <hr>
+                    <div class="sidebar-others">
+                        <a href="https://github.com/ArmaanCode2" class="other-item" target="_blank">Github</a>
+                        <a href="https://armaancode2.github.io/Weather.github.io/weather_app.html" class="other-item" target="_blank">Weather App</a>
+                    </div>
+                </aside>
+            </div>
+            <div class="cart">
+                <svg class="shopping-cart-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path>
+                    <path d="M17 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path>
+                    <path d="M17 17H6V3H4"></path>
+                    <path d="m6 5 14 1-1 7H6"></path>
+                </svg>
+                <div class="item-counter">
+                    <span>0</span>
+                </div>
+            </div>
+            <script>
+                const menuToggle = document.querySelector('.menu-toggle');
+                const sidebar = document.querySelector('.sidebar');
+
+                menuToggle.addEventListener('click',()=>{
+                    menuToggle.classList.toggle('is-active');
+                    sidebar.classList.toggle('is-active');
+                })
+            </script>
+    </nav>

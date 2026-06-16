@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armaani Kapde</title>
+    {{>cssImport}}
+    </head>
+<body>
+    {{>nav}}
+    
+    <section class="upperSec">
+        <div class="heading">
+            <h1>T-shirt Custom Designs</h1>
+            <p>Get Custom Designed T-shirt. Customised shirts with all colors </p>
+            <button class="purchaseBtn btn">Purchase Now</button>
+        </div>
+        <img src="./img/headingShirt.png" alt="Image" class="headingImg">
+    </section>
+
+    <section class="discoverSec">
+        <div class="discoverText">
+            <h2>Discover Creators and their products</h2>
+            <button class="discoverBtn btn">Discover</button>
+        </div>
+        <img class="discoverImg" src="img/final.png" alt="products">
+    </section>
+
+    <section class="recommend" id="recommend">
+        <h3 class="recommendText">Recommendations For You</h3>
+        <div class="recommendCards">
+
+            <div class="recommendCard">
+                <img src="img/products/tshirt-black.jpg"  alt="">
+            </div>
+
+            <div class="recommendCard">
+                <img src="img/products/tshirt-white.jpg" alt="">
+            </div>
+
+            <div class="recommendCard">
+                <img src="img/products/tshirt-blue.jpg" alt="">
+            </div>
+
+            <div class="recommendCard">
+                <img src="img/products/bag-blue.jpg"  alt="">
+            </div>
+        </div>
+
+        <div class="recommendCards">
+            <div class="recommendCard">
+                <img src="img/products/hoodie-grey.jpg"  alt="">
+            </div>
+
+            <div class="recommendCard">
+                <img src="img/products/hoodie-pink.jpg"  alt="">
+            </div>
+
+            <div class="recommendCard">
+                <img src="img/products/tshirt-white-2.jpg" alt="">
+            </div>
+
+            <div class="recommendCard">
+                <img src="img/products/tshirt-brown.jpg"  alt="">
+            </div>
+        </div>
+    </section>
+    
+    <section class="sliderSec">
+        <div class="slider">
+            <div class="slides">
+                <div class="slide">
+                    <!-- make custom images for slider and replace it here -->
+                    <!-- image size 800x400 -->
+                    <img src="img/slider/slider-img-1.webp">
+                </div>
+                <div class="slide">
+                    <img src="img/slider/slider-img-2.webp">
+                </div>
+                <div class="slide">
+                    <img src="img/slider/slider-img-3.webp">
+                </div>
+                <div class="slide">
+                    <img src="img/slider/slider-img-4.webp">
+                </div>
+            </div>
+                <div class="nav arrowNav">
+                    <div class="arrow prev">&#10094;</div>
+                    <div class="arrow next">&#10095;</div>
+                </div>
+                <div class="indicators">
+                    <div class="indicator active"></div>
+                    <div class="indicator"></div>
+                    <div class="indicator"></div>
+                    <div class="indicator"></div>
+                </div>
+        </div>
+
+    </section>
+
+    <section class="service">
+
+        <div class="delivery">
+            <img src="img/delivery.png" class="serviceImg" alt="delivery">
+            <h4 class="deliveryHeading">Free Shipping</h4>
+            <p>No delivery charges on all orders placed from India</p>
+        </div>
+
+        <div class="replace">
+            <img src="img/replace.png" class="serviceImg" alt="replacement">
+            <h4 class="replaceHeading">10 Days replacement</h4>
+            <p>replacement on all products delivered in India upto 10 days</p>
+        </div>
+
+        <div class="offers">
+            <img src="img/discount.png" class="serviceImg" alt="offers">
+            <h4 class="offerHeading">Exciting Offers</h4>
+            <p>Coupons and offers are available on all products</p>
+        </div>
+    </section>
+
+    <div class="scrollTop">
+        <button onclick="topFunction()" id="scrollBtn" title="Go to top"><svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" d="M6.352 9.248a1.2 1.2 0 0 1 0-1.696l4.8-4.8a1.2 1.2 0 0 1 1.696 0l4.8 4.8a1.2 1.2 0 0 1-1.696 1.696L13.2 6.497V20.4a1.2 1.2 0 1 1-2.4 0V6.497L8.048 9.248a1.2 1.2 0 0 1-1.696 0Z" clip-rule="evenodd"></path>
+        </svg></button>
+    </div>
+
+    {{>footer}}
+    <script src="js/script.js"></script>
+</body>
+</html> 

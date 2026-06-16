@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart</title>
+    {{>cssImport}}
+</head>
+<body>
+    {{>nav}}
+
+        <section class="cartSec">
+
+    <h1 class="cartTitle">Shopping Cart</h1>
+
+    <div class="cartContainer">
+
+        <div class="cartItem">
+
+            <div class="itemImg">
+                <img src="/img/tshirt.png" alt="product">
+            </div>
+
+            <div class="itemInfo">
+                <h2>Tshirt White</h2>
+                <p>Size: M</p>
+                <p class="price">₹999</p>
+
+                <div class="quantity">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+            </div>
+
+            <button class="removeBtn">
+                Remove
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="cartSummary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summaryRow">
+            <span>Subtotal</span>
+            <span>₹2498</span>
+        </div>
+
+        <div class="summaryRow">
+            <span>Shipping</span>
+            <span>Free</span>
+        </div>
+
+        <div class="summaryRow total">
+            <span>Total</span>
+            <span>₹2498</span>
+        </div>
+
+        <button class="checkoutBtn">
+            Proceed To Checkout
+        </button>
+
+    </div>
+
+</section>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>

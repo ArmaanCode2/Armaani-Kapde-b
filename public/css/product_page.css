@@ -1,0 +1,142 @@
+.font{
+    font: var(--font);
+}
+
+.productSec{
+    margin: 2% 20%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.product-content h2{
+    font-size: 2rem;
+    width: 10vw;
+}
+
+#size-information{
+    font-size: 20px;
+    margin: 2rem 0 0.5rem -2px;
+}
+
+.sizes{
+    display: flex;
+    flex-direction: row;
+}
+
+.sizes div{
+    margin-right: 15px;
+    padding: 10px;
+    outline: 1px solid black;
+    cursor: pointer;
+    transition: .3s all linear;
+}
+
+.sizes div:focus{
+    background-color: black;
+    color: white;
+    outline: 1px solid white;
+}
+
+div.prices{
+    display: flex;
+    flex-direction: row;
+    margin: 1rem 0;
+    font-size: 17px;
+}
+
+.discounted-price{
+    color: red;
+    font-weight: 600;
+}
+
+.original-price{
+    margin-right: 10px;
+    text-decoration: line-through;
+    color: grey;
+}
+
+.purchaseProductBtn{
+    display: block;
+    width: 30%;
+    padding: 16px;
+    margin: 15px 0;
+}
+
+.purchaseProductBtn:nth-child(1):hover{
+    color: white;
+    background-color: var(--c20);
+    border: 1px solid transparent;
+}
+
+.purchaseProductBtn:nth-child(2){
+    color: black;
+    background-color: transparent;
+    border: 1px solid black;
+}
+.purchaseProductBtn:nth-child(2):hover{
+    color: white;
+    background-color: var(--c20);
+    border: 1px solid transparent;
+}
+
+/* reponsiveness starts */
+@media only screen and (max-width: 1200px) {
+    .productSec{
+        margin: 2%;
+    }
+}
+
+
+@media only screen and (max-width: 1000px) {
+    .productSec{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .product-content{
+        width: 50vw;
+    }
+    .product-content h2{
+        width: 100%;
+    }
+}
+
+
+@media only screen and (max-width: 700px) {
+    .image-container img{
+        width: 50vh;
+    }
+    #size-information{
+        margin: 0.5rem 0;
+    }
+    .purchaseProductBtn{
+        padding: 14px;
+    }
+    .purchaseBtn{
+        width: calc(100% - 40%) !important;
+    }
+    .product-content{
+        width: 58vw;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    nav{
+        position: relative !important;
+    }
+    .purchaseBtn{
+        margin: .5rem 0 !important;
+        font-size: 13px !important;
+        padding: 12px !important;
+    }
+    .image-container img{
+        width: 35vh;
+    }
+    .prices{
+        margin: .5rem;
+    }
+    .product-content{
+        width: 70vw;
+    }
+}
